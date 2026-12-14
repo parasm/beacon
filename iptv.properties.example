@@ -1,0 +1,7 @@
+# Optional. Copy this file to "iptv.properties" and fill it in to bake your
+# login into your own build, so you never have to type it with the TV remote.
+# iptv.properties is git-ignored. Anyone who gets the APK can read these values,
+# so only do this for a build that stays on your own devices.
+iptv.server=http://example.com:8080
+iptv.username=
+iptv.password=

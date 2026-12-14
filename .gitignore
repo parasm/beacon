@@ -1,0 +1,9 @@
+.gradle/
+build/
+local.properties
+# Holds your provider login for pre-filled builds. Never commit it.
+iptv.properties
+*.apk
+.idea/
+*.iml
+.kotlin/
